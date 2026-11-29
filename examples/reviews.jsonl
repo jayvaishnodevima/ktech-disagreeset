@@ -1,0 +1,3 @@
+{"id":"case-1","prompt":"What is the refund window?","a":"30 days","b":"14 days","choice":"b","category":"stale-policy"}
+{"id":"case-2","prompt":"Which amount appears on the invoice?","a":"$500","b":"$50","choice":"b","category":"number"}
+{"id":"case-3","prompt":"Can the order be returned tomorrow?","a":"Yes","b":"No","choice":"neither","category":"missing-context"}
