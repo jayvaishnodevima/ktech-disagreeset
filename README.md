@@ -7,6 +7,8 @@ Choose a compact regression set from reviewed AI output disagreements. An open s
 Python 3.10+ is required. No API key, model download, or external service is needed.
 
 ```bash
+git clone https://github.com/jayvaishnodevima/ktech-disagreeset.git
+cd ktech-disagreeset
 python -m pip install -e .
 python -m disagreeset examples/reviews.jsonl --budget 2
 ```
